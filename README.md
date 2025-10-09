@@ -1,7 +1,7 @@
 # task-cli
 Task tracker is a project used to track and manage your tasks.
 
-Usage: task-cli <command> [arguments]
+Usage: task-cli command [arguments]
 
 # Adding a new task
 task-cli add "Buy groceries"
