@@ -4,7 +4,7 @@ import json
 
 from task_cli.task import Task
 
-TASKS_FILE = "/Users/gowthamravella/Desktop/task-cli/src/task_cli/tasks.json"
+TASKS_FILE = "src/task_cli/tasks.json"
 
 class TaskManager:
 
