@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "description": "Go to gym",
+    "status": "todo",
+    "createdAt": "2025-10-08T11:00:00",
+    "updatedAt": "2025-10-08T11:00:00"
+  },
+  {
+    "id": 3,
+    "description": "Math assignment",
+    "status": "todo",
+    "createdAt": "2025-10-09T13:35:48.551701",
+    "updatedAt": "2025-10-09T13:35:48.551701"
+  }
+]
